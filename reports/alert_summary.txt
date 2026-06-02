@@ -1,0 +1,37 @@
+
+╔══════════════════════════════════════════════════════╗
+║       SECURE FILE MONITOR — ALERT SUMMARY            ║
+╚══════════════════════════════════════════════════════╝
+
+[ File Monitor ] — /home/kali/secure_file_monitor/logs/file_events.log
+  Total log entries : 12
+  [ALERT] events    : 2
+  [MODIFIED] events    : 1
+  [CREATED] events    : 1
+
+  High Priority Events:
+    → [2026-05-30 12:57:26] [ALERT] Sensitive file CREATED: /home/kali/secure_file_monitor/monitored_zone/secret.txt | Hash: 3578471a1e081029acb769091e044d3f880d4d84e60b02a6913de484cb471a8e
+    → [2026-05-30 12:57:26] [ALERT] Sensitive file MODIFIED: /home/kali/secure_file_monitor/monitored_zone/secret.txt | Hash: 3578471a1e081029acb769091e044d3f880d4d84e60b02a6913de484cb471a8e
+
+[ Integrity Checker ] — /home/kali/secure_file_monitor/logs/integrity_log.txt
+  Total log entries : 13
+  [TAMPERED] events    : 1
+
+  High Priority Events:
+    → [2026-05-30 13:15:35] [TAMPERED] Hash mismatch detected: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+
+[ Movement Detector ] — /home/kali/secure_file_monitor/logs/movement_alerts.log
+  Total log entries : 19
+  [CRITICAL] events    : 2
+
+  High Priority Events:
+    → [2026-05-30 13:45:53] [CRITICAL] Sensitive file appeared in unauthorized location!
+    → [2026-05-30 13:46:12] [CRITICAL] Sensitive file appeared in unauthorized location!
+
+=======================================================
+  OVERALL SUMMARY
+=======================================================
+  Total Alerts & Critical Events : 4
+  Total Critical (Unauthorized)  : 2
+  Total Tampered Files Detected  : 1
+=======================================================

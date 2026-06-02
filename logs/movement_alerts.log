@@ -1,0 +1,19 @@
+[2026-05-30 13:25:04] [START] Movement detector started.
+[2026-05-30 13:25:04] [INFO] Watching: /home/kali/secure_file_monitor
+[2026-05-30 13:25:04] [INFO] Sensitive files: ['secret.txt', 'employees.csv']
+[2026-05-30 13:25:04] [INFO] Unauthorized zones: ['/home/kali/Desktop', '/home/kali/Downloads', '/tmp']
+[2026-05-30 13:35:59] [STOP] Movement detector stopped.
+[2026-05-30 13:45:28] [START] Movement detector started.
+[2026-05-30 13:45:28] [INFO] Watching: /home/kali/secure_file_monitor
+[2026-05-30 13:45:28] [INFO] Sensitive files: ['secret.txt', 'employees.csv']
+[2026-05-30 13:45:28] [INFO] Unauthorized zones: ['/home/kali/Desktop', '/home/kali/Downloads', '/tmp']
+[2026-05-30 13:45:28] [INFO] Also watching unauthorized zone: /home/kali/Desktop
+[2026-05-30 13:45:28] [INFO] Also watching unauthorized zone: /home/kali/Downloads
+[2026-05-30 13:45:28] [INFO] Also watching unauthorized zone: /tmp
+[2026-05-30 13:45:53] [CRITICAL] Sensitive file appeared in unauthorized location!
+[2026-05-30 13:45:53]   File   : secret.txt
+[2026-05-30 13:45:53]   Location: /home/kali/Desktop/secret.txt
+[2026-05-30 13:46:12] [CRITICAL] Sensitive file appeared in unauthorized location!
+[2026-05-30 13:46:12]   File   : employees.csv
+[2026-05-30 13:46:12]   Location: /tmp/employees.csv
+[2026-05-30 13:51:18] [STOP] Movement detector stopped.

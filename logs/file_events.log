@@ -1,0 +1,12 @@
+[2026-05-29 08:40:51] [START] File monitoring started.
+[2026-05-29 08:40:51] [INFO] Watching: /home/kali/secure_file_monitor/monitored_zone
+[2026-05-29 08:40:51] [INFO] Sensitive zone: /home/kali/secure_file_monitor/sensitive_zone
+[2026-05-29 08:41:29] [STOP] Monitoring stopped by user.
+[2026-05-30 12:54:47] [START] File monitoring started.
+[2026-05-30 12:54:47] [INFO] Watching: /home/kali/secure_file_monitor/monitored_zone
+[2026-05-30 12:54:47] [INFO] Sensitive zone: /home/kali/secure_file_monitor/sensitive_zone
+[2026-05-30 12:55:52] [CREATED] /home/kali/secure_file_monitor/monitored_zone/test.txt | Hash: 0c15e883dee85bb2f3540a47ec58f617a2547117f9096417ba5422268029f501
+[2026-05-30 12:55:52] [MODIFIED] /home/kali/secure_file_monitor/monitored_zone/test.txt | Hash: 0c15e883dee85bb2f3540a47ec58f617a2547117f9096417ba5422268029f501
+[2026-05-30 12:57:26] [ALERT] Sensitive file CREATED: /home/kali/secure_file_monitor/monitored_zone/secret.txt | Hash: 3578471a1e081029acb769091e044d3f880d4d84e60b02a6913de484cb471a8e
+[2026-05-30 12:57:26] [ALERT] Sensitive file MODIFIED: /home/kali/secure_file_monitor/monitored_zone/secret.txt | Hash: 3578471a1e081029acb769091e044d3f880d4d84e60b02a6913de484cb471a8e
+[2026-05-30 13:04:06] [STOP] Monitoring stopped by user.

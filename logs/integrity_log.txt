@@ -1,0 +1,13 @@
+[2026-05-30 13:08:31] [BASELINE] Hash captured for: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+[2026-05-30 13:08:31] [BASELINE] Hash: 3578471a1e081029acb769091e044d3f880d4d84e60b02a6913de484cb471a8e
+[2026-05-30 13:09:16] [OK] Integrity verified: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+[2026-05-30 13:13:57] [BASELINE] Hash captured for: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+[2026-05-30 13:13:57] [BASELINE] Hash: 72e3148dc10b5e22f4ff33e1b8cbe8b75c6730e6b736ea0c32fb63f71d5e3314
+[2026-05-30 13:13:59] [OK] Integrity verified: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+[2026-05-30 13:14:37] [BASELINE] Hash captured for: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+[2026-05-30 13:14:37] [BASELINE] Hash: 72e3148dc10b5e22f4ff33e1b8cbe8b75c6730e6b736ea0c32fb63f71d5e3314
+[2026-05-30 13:14:45] [BASELINE] Hash captured for: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+[2026-05-30 13:14:45] [BASELINE] Hash: 72e3148dc10b5e22f4ff33e1b8cbe8b75c6730e6b736ea0c32fb63f71d5e3314
+[2026-05-30 13:15:35] [TAMPERED] Hash mismatch detected: /home/kali/secure_file_monitor/sensitive_zone/secret.txt
+[2026-05-30 13:15:35]   Expected : 72e3148dc10b5e22f4ff33e1b8cbe8b75c6730e6b736ea0c32fb63f71d5e3314
+[2026-05-30 13:15:35]   Got      : 28337d6c6d95e5e5edad299efcf002112e751ecfcb53a7dfd5ede58e9a6afec3
